@@ -800,28 +800,6 @@
   .load-more{display:block;width:100%;margin-top:14px;padding:14px;border-radius:40px;border:1px solid rgba(229,9,20,.5);background:rgba(229,9,20,.14);color:#fff;font:inherit;font-weight:800;font-size:13px;text-align:center;text-decoration:none;cursor:pointer}
   @media(max-width:768px){.rail .tile{flex-basis:112px}.rail.big .tile{flex-basis:150px}}
 </style>
-<style id="liquid">
-  .topbar,.chip-btn,.avatar-btn,.filter,.hero-watch-btn,.hero-dot,.bottom-nav,.block-link,.search-shell,.footer-glass{
-    background:linear-gradient(160deg,rgba(200,204,214,.22),rgba(70,74,84,.18) 48%,rgba(229,9,20,.14))!important;
-    border:1px solid rgba(255,255,255,.22)!important;
-    -webkit-backdrop-filter:blur(16px) saturate(180%)!important;backdrop-filter:blur(16px) saturate(180%)!important;
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -10px 22px rgba(229,9,20,.12),0 10px 26px rgba(0,0,0,.45)!important;
-    position:relative;overflow:hidden}
-  .bottom-nav{border-radius:40px!important;left:50%!important;transform:translateX(-50%);width:min(440px,calc(100% - 24px));bottom:calc(12px + env(safe-area-inset-bottom,0px))!important;animation:liquidFloat 5s ease-in-out infinite}
-  .bottom-nav::before,.chip-btn::before,.filter::before{content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-18deg);animation:liquidSheen 4.5s ease-in-out infinite;pointer-events:none}
-  .filter.on{background:linear-gradient(160deg,rgba(255,70,78,.75),rgba(150,6,15,.7))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 22px rgba(229,9,20,.55)!important}
-  .tile,.top10-poster,.hero-frame{box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08)}
-  .tile:hover,.top10-card:hover .top10-poster{box-shadow:0 0 0 1px rgba(255,255,255,.3),0 0 28px rgba(229,9,20,.5)!important}
-  .liquid-blob{position:fixed;z-index:-1;width:52vmax;height:52vmax;border-radius:50%;filter:blur(70px);opacity:.35;pointer-events:none;background:radial-gradient(circle,rgba(229,9,20,.8),transparent 70%);animation:blobDrift 14s ease-in-out infinite alternate}
-  .liquid-blob.b2{background:radial-gradient(circle,rgba(170,175,190,.6),transparent 70%);left:auto;right:-20vmax;top:50vh;animation-duration:18s;animation-delay:-6s}
-  @keyframes liquidFloat{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-6px)}}
-  @keyframes liquidSheen{0%{left:-60%}55%,100%{left:130%}}
-  @keyframes blobDrift{to{transform:translate(12vw,8vh) scale(1.15)}}
-  .filter{flex-shrink:0!important;white-space:nowrap!important;padding:9px 18px!important;min-width:max-content}
-  .filter-track{gap:8px}
-  @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
-</style>
-<div class="liquid-blob" aria-hidden="true"></div><div class="liquid-blob b2" aria-hidden="true"></div>
 </head>
 <body>
 
@@ -1273,4 +1251,15 @@ const FULL = [
   { subjectId:"7067777287819083920", title:"Would You Marry Me?", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/7d0bfa691305f4b5f63105dc9d1bbbcf.jpg", year:"2025", rating:"8.1", type:"series", genre:"Comedy", detailPath:"would-you-marry-me-ESDvhDGu6q8", desc:"A fake husband for 90 days." },
   { subjectId:"6200753306537968464", title:"Spirit Fingers", poster:"https://pbcdnw.aoneroom.com/image/2025/11/02/8bae20a5042e65b4f8289f607a090abb.jpg", year:"2025", rating:"9.4", type:"series", genre:"Comedy", detailPath:"spirit-fingers-gmrYmeZv3o7", desc:"A scared high school girl finds herself." },
   { subjectId:"8687022708368067632", title:"Ms. Incognito", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/36e79c73f56bca2ece63f9f2c66692af.jpg", year:"2025", rating:"8.5", type:"series", genre:"Crime", detailPath:"ms-incognito-sCoKXiGEIla", desc:"A bodyguard enters a contract marriage." },
-  { subjectId:"8962252613651680272", title:"Last Summer", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/b8d786cb20b369da411d94b66d168919.jpg", year:"2025", rating:"6.2", type:"series", genre:"Drama", detailPath:"last-summer-8QgGc89d3Ga"
+  { subjectId:"8962252613651680272", title:"Last Summer", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/b8d786cb20b369da411d94b66d168919.jpg", year:"2025", rating:"6.2", type:"series", genre:"Drama", detailPath:"last-summer-8QgGc89d3Ga", desc:"Twin brothers and hidden feelings." },
+  { subjectId:"7971460695630268168", title:"Nice to Not Meet You", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/cb497f6d4144ab021b9b44d10fac679d.jpg", year:"2025", rating:"6.8", type:"series", genre:"Comedy", detailPath:"nice-to-not-meet-you-ISQbrNdnRu9", desc:"A journalist meets a fading actor." },
+  { subjectId:"5613114608178413712", title:"Typhoon Boss", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/bbff0646041eb6865431d8dfcdca88dc.jpg", year:"2025", rating:"7.4", type:"series", genre:"Drama", detailPath:"typhoon-boss-Olw7qpI7EG6", desc:"CEO Kang Tae Pung." },
+  { subjectId:"2496623666037948736", title:"Genie, Make a Wish", poster:"https://pbcdnw.aoneroom.com/image/2025/12/03/829c1e3febb61799a9ad9829dffb5352.jpg", year:"2025", rating:"6.5", type:"series", genre:"Comedy", detailPath:"genie-make-a-wish-I8jhwHTyqY2", desc:"A genie and his master." },
+  { subjectId:"8351361447146015120", title:"Bon Appétit, Your Majesty", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/530934d5bf0d946027f1454e27c78c34.jpg", year:"2025", rating:"8.1", type:"series", genre:"Drama", detailPath:"bon-appetit-your-majesty-qvFmiz5kVW9", desc:"A chef lands in Joseon Dynasty." },
+  { subjectId:"634873111225286800", title:"Confidence Queen", poster:"https://pbcdnw.aoneroom.com/image/2025/11/27/c9a5f5a9a505d0a31dc2e906249c479b.jpg", year:"2025", rating:"6.3", type:"series", genre:"Comedy", detailPath:"confidence-queen-gCNHc9ZITK", desc:"A con artist exposes scammers." },
+  { subjectId:"4957671848453521360", title:"Tempest", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/5f92b8a6c3e5c5b57bc2673b959cb99d.jpg", year:"2025", rating:"6.8", type:"series", genre:"Action", detailPath:"tempest-e9Hr04LbeU5", desc:"A conspiracy threatens the Korean peninsula." },
+  { subjectId:"8022091249731667208", title:"Twelve", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/8d56b59cf8d99894a1830d2fe681df2b.jpg", year:"2025", rating:"5.2", type:"series", genre:"Action", detailPath:"twelve-wKVmT5jgBy9", desc:"Twelve angels protect Korea." },
+  { subjectId:"6211407022844792592", title:"The Murky Stream", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/ebaf57a6a9f1c0d4d099b0b9edc54455.jpg", year:"2025", rating:"7.7", type:"series", genre:"Action", detailPath:"the-murky-stream-A2WxFSdjQo7", desc:"A gangster becomes a Joseon legend." },
+
+  // ===== THAI-DRAMA =====
+  { subjectId:"7919789329219044256", title:"ClaireBell", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/f3
