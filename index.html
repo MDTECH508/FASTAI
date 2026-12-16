@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#08080a" />
+  <meta name="theme-color" content="#080808" />
   <title>BLAST FLIX — Accueil</title>
   <link rel="preconnect" href="https://pbcdnw.aoneroom.com" crossorigin>
   <style>
     * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; -webkit-font-smoothing:antialiased; }
     :root {
-      --bg:#08080a; --surface:#111114; --surface-2:#17171b;
+      --bg:#080808; --surface:#111111; --surface-2:#171717;
       --line:rgba(255,255,255,0.07); --line-strong:rgba(255,255,255,0.16);
-      --ink:#f6f6f8; --ink-2:rgba(246,246,248,0.58); --ink-3:rgba(246,246,248,0.32);
-      --accent:#ff4d4d; --accent-2:#ff8a3d; --accent-3:#ffd166;
-      --violet:#a78bfa; --mint:#4ade80; --sky:#38bdf8;
+      --ink:#f6f6f6; --ink-2:rgba(246,246,246,0.58); --ink-3:rgba(246,246,246,0.32);
+      --accent:#9b9b9b; --accent-2:#aaaaaa; --accent-3:#bdbdbd;
+      --violet:#a9a9a9; --mint:#b3b3b3; --sky:#adadad;
       --r-xl:22px; --r-lg:18px; --r-md:13px;
       --spring:0.42s cubic-bezier(0.34,1.56,0.64,1);
       --ease:0.28s cubic-bezier(0.4,0,0.2,1);
@@ -29,9 +29,9 @@
     .backdrop {
       position:fixed; inset:0; z-index:-2; pointer-events:none;
       background:
-        radial-gradient(900px 520px at 12% -8%, rgba(255,77,77,0.16), transparent 60%),
-        radial-gradient(760px 480px at 96% 4%, rgba(167,139,250,0.14), transparent 60%),
-        radial-gradient(680px 560px at 50% 110%, rgba(56,189,248,0.08), transparent 60%),
+        radial-gradient(900px 520px at 12% -8%, rgba(155,155,155,0.16), transparent 60%),
+        radial-gradient(760px 480px at 96% 4%, rgba(169,169,169,0.14), transparent 60%),
+        radial-gradient(680px 560px at 50% 110%, rgba(173,173,173,0.08), transparent 60%),
         var(--bg);
     }
     .backdrop::after {
@@ -44,7 +44,7 @@
     /* SPLASH */
     #splash {
       position:fixed; inset:0; z-index:9999;
-      background:radial-gradient(700px 400px at 50% 40%, rgba(255,77,77,0.14), transparent 65%), var(--bg);
+      background:radial-gradient(700px 400px at 50% 40%, rgba(155,155,155,0.14), transparent 65%), var(--bg);
       display:flex; flex-direction:column; align-items:center; justify-content:center;
       gap:24px; transition:opacity 0.6s ease, visibility 0.6s ease;
     }
@@ -55,7 +55,7 @@
     }
     .splash-logo svg {
       width:70px; height:70px;
-      filter:drop-shadow(0 0 24px rgba(255,77,77,0.6));
+      filter:drop-shadow(0 0 24px rgba(155,155,155,0.6));
       animation:logoPulse 2s ease-in-out infinite;
     }
     @keyframes logoPulse {
@@ -115,7 +115,7 @@
       display:flex; align-items:center; justify-content:space-between; gap:12px;
       padding:12px 18px;
       padding-top:calc(12px + env(safe-area-inset-top,0px));
-      background:rgba(8,8,10,0.72);
+      background:rgba(8,8,8,0.72);
       backdrop-filter:blur(28px) saturate(160%);
       -webkit-backdrop-filter:blur(28px) saturate(160%);
       border-bottom:1px solid var(--line);
@@ -123,9 +123,9 @@
     .brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:inherit; }
     .brand-glyph {
       width:40px; height:40px; border-radius:13px; position:relative;
-      background:linear-gradient(150deg,#ff4d4d,#ff8a3d 55%,#ffd166);
+      background:linear-gradient(150deg,#9b9b9b,#aaaaaa 55%,#bdbdbd);
       display:flex; align-items:center; justify-content:center;
-      box-shadow:0 6px 20px rgba(255,77,77,0.32), inset 0 1px 0 rgba(255,255,255,0.35);
+      box-shadow:0 6px 20px rgba(155,155,155,0.32), inset 0 1px 0 rgba(255,255,255,0.35);
       overflow:hidden;
     }
     .brand-glyph::after {
@@ -137,7 +137,7 @@
       0%, 100% { transform:translateX(-120%); }
       50% { transform:translateX(120%); }
     }
-    .brand-glyph svg { width:18px; height:18px; fill:#120a05; stroke:none; position:relative; z-index:1; }
+    .brand-glyph svg { width:18px; height:18px; fill:#0b0b0b; stroke:none; position:relative; z-index:1; }
     .brand-name { font-size:17px; font-weight:900; letter-spacing:-0.6px; }
     .brand-name em { font-style:normal; color:var(--accent-2); }
     .topbar-actions { display:flex; gap:8px; align-items:center; }
@@ -155,7 +155,7 @@
       width:38px; height:38px; border-radius:50%;
       background:linear-gradient(150deg, var(--violet), var(--accent));
       border:2px solid var(--line-strong);
-      color:#fff; font-size:14px; font-weight:900;
+      color:#ffffff; font-size:14px; font-weight:900;
       display:flex; align-items:center; justify-content:center;
       text-decoration:none; cursor:pointer;
       transition:all var(--spring);
@@ -185,8 +185,8 @@
     .hero-slide::after {
       content:''; position:absolute; inset:0;
       background:
-        linear-gradient(to top, rgba(8,8,10,0.92) 6%, rgba(8,8,10,0.4) 45%, transparent 75%),
-        linear-gradient(to right, rgba(8,8,10,0.7) 0%, transparent 55%);
+        linear-gradient(to top, rgba(8,8,8,0.92) 6%, rgba(8,8,8,0.4) 45%, transparent 75%),
+        linear-gradient(to right, rgba(8,8,8,0.7) 0%, transparent 55%);
     }
     .hero-slide-body {
       position:absolute; inset:auto 0 0 0; z-index:2;
@@ -198,10 +198,10 @@
       display:inline-flex; align-items:center; gap:4px;
       align-self:flex-start;
       padding:3px 8px; border-radius:50px;
-      background:rgba(255,77,77,0.2);
-      border:1px solid rgba(255,77,77,0.45);
+      background:rgba(155,155,155,0.2);
+      border:1px solid rgba(155,155,155,0.45);
       font-size:8px; font-weight:900; letter-spacing:0.9px;
-      text-transform:uppercase; color:#ff9d8a;
+      text-transform:uppercase; color:#b1b1b1;
       backdrop-filter:blur(6px);
     }
     .hero-kicker .svg { width:8px; height:8px; fill:currentColor; stroke:none; }
@@ -228,11 +228,11 @@
       display:inline-flex; align-items:center; gap:5px;
       align-self:flex-start;
       padding:7px 14px; border-radius:9px;
-      background:var(--ink); color:#0a0a0c;
+      background:var(--ink); color:#0a0a0a;
       font-size:11px; font-weight:900; letter-spacing:-0.1px;
       text-decoration:none; cursor:pointer; font-family:inherit;
       border:none; transition:all var(--spring);
-      box-shadow:0 4px 14px rgba(246,246,248,0.28);
+      box-shadow:0 4px 14px rgba(246,246,246,0.28);
       margin-top:2px;
     }
     .hero-watch-btn:hover { transform:translateY(-1px) scale(1.03); }
@@ -281,9 +281,9 @@
     }
     .filter:hover:not(.on) { color:var(--ink); border-color:var(--line-strong); }
     .filter.on {
-      background:linear-gradient(150deg, #ff4d4d, #ff8a3d);
-      border-color:transparent; color:#170b06;
-      box-shadow:0 6px 20px rgba(255,77,77,0.35), inset 0 1px 0 rgba(255,255,255,0.4);
+      background:linear-gradient(150deg, #9b9b9b, #aaaaaa);
+      border-color:transparent; color:#0d0d0d;
+      box-shadow:0 6px 20px rgba(155,155,155,0.35), inset 0 1px 0 rgba(255,255,255,0.4);
     }
 
     /* SECTIONS */
@@ -300,15 +300,15 @@
     .block-title .mark {
       width:5px; height:20px; border-radius:3px;
       background:linear-gradient(to bottom, var(--accent), var(--accent-2));
-      box-shadow:0 0 12px rgba(255,77,77,0.5);
+      box-shadow:0 0 12px rgba(155,155,155,0.5);
     }
     .block-title .tag {
       padding:3px 8px; border-radius:6px;
       font-size:8.5px; font-weight:900; letter-spacing:0.8px;
       text-transform:uppercase;
-      background:rgba(255,209,102,0.14);
+      background:rgba(189,189,189,0.14);
       color:var(--accent-3);
-      border:1px solid rgba(255,209,102,0.3);
+      border:1px solid rgba(189,189,189,0.3);
     }
     .block-link {
       display:inline-flex; align-items:center; gap:4px;
@@ -345,11 +345,11 @@
     }
     .tile:hover {
       transform:translateY(-7px) scale(1.02);
-      border-color:rgba(255,77,77,0.4);
+      border-color:rgba(155,155,155,0.4);
       box-shadow:
         0 22px 44px rgba(0,0,0,0.6),
-        0 0 32px rgba(255,77,77,0.15),
-        0 0 0 1px rgba(255,77,77,0.25);
+        0 0 32px rgba(155,155,155,0.15),
+        0 0 0 1px rgba(155,155,155,0.25);
       z-index:2;
     }
     .tile:active { transform:translateY(-2px) scale(0.99); }
@@ -367,7 +367,7 @@
     .tile:hover .tile-img { transform:scale(1.08); }
     .tile-skel {
       position:absolute; inset:0;
-      background:linear-gradient(100deg, #141416 0%, #1e1e22 48%, #141416 100%);
+      background:linear-gradient(100deg, #141414 0%, #1e1e1e 48%, #141414 100%);
       background-size:220% 100%;
       animation:sweep 1.4s linear infinite;
     }
@@ -375,24 +375,24 @@
     .tile-rank {
       position:absolute; top:8px; left:8px; z-index:3;
       width:28px; height:28px; border-radius:9px;
-      background:linear-gradient(150deg, #ffd166, #ff8a3d);
-      color:#170b06; font-size:13px; font-weight:900;
+      background:linear-gradient(150deg, #bdbdbd, #aaaaaa);
+      color:#0d0d0d; font-size:13px; font-weight:900;
       display:flex; align-items:center; justify-content:center;
-      box-shadow:0 4px 14px rgba(255,138,61,0.5), inset 0 1px 0 rgba(255,255,255,0.5);
+      box-shadow:0 4px 14px rgba(170,170,170,0.5), inset 0 1px 0 rgba(255,255,255,0.5);
     }
     .tile-new {
       position:absolute; top:8px; left:8px; z-index:3;
       padding:3px 8px; border-radius:5px;
       background:linear-gradient(150deg, var(--accent), var(--accent-2));
-      color:#fff; font-size:8px; font-weight:900; letter-spacing:0.5px;
-      box-shadow:0 3px 12px rgba(255,77,77,0.5);
+      color:#ffffff; font-size:8px; font-weight:900; letter-spacing:0.5px;
+      box-shadow:0 3px 12px rgba(155,155,155,0.5);
       text-transform:uppercase;
     }
     .tile-hd {
       position:absolute; top:8px; right:8px; z-index:3;
       padding:3px 7px; border-radius:5px;
       font-size:8px; font-weight:900; letter-spacing:0.5px;
-      background:rgba(8,8,10,0.72);
+      background:rgba(8,8,8,0.72);
       border:1px solid var(--line-strong);
       color:var(--sky);
       backdrop-filter:blur(10px);
@@ -400,7 +400,7 @@
     .tile-heart {
       position:absolute; bottom:8px; right:8px; z-index:3;
       width:29px; height:29px; border-radius:50%;
-      background:rgba(8,8,10,0.7);
+      background:rgba(8,8,8,0.7);
       border:1px solid var(--line-strong);
       color:var(--ink-2);
       display:flex; align-items:center; justify-content:center;
@@ -409,11 +409,11 @@
       transition:all var(--spring);
     }
     .tile-heart .svg { width:13px; height:13px; }
-    .tile-heart:hover { color:var(--accent); border-color:rgba(255,77,77,0.5); transform:scale(1.12); }
+    .tile-heart:hover { color:var(--accent); border-color:rgba(155,155,155,0.5); transform:scale(1.12); }
     .tile-heart.liked {
-      background:linear-gradient(150deg, #ff4d4d, #ff8a3d);
-      border-color:transparent; color:#170b06;
-      box-shadow:0 4px 14px rgba(255,77,77,0.5);
+      background:linear-gradient(150deg, #9b9b9b, #aaaaaa);
+      border-color:transparent; color:#0d0d0d;
+      box-shadow:0 4px 14px rgba(155,155,155,0.5);
     }
     .tile-heart.liked .svg { fill:currentColor; animation:pop 0.5s cubic-bezier(0.34,1.56,0.64,1); }
     @keyframes pop { 0% { transform:scale(0.6); } 55% { transform:scale(1.35); } 100% { transform:scale(1); } }
@@ -478,7 +478,7 @@
     }
     .top10-card:hover .top10-num {
       -webkit-text-stroke-color:var(--accent);
-      filter:drop-shadow(0 0 20px rgba(255,77,77,0.6));
+      filter:drop-shadow(0 0 20px rgba(155,155,155,0.6));
     }
 
     .top10-poster {
@@ -495,10 +495,10 @@
       transition:all 0.4s var(--ease);
     }
     .top10-card:hover .top10-poster {
-      border-color:rgba(255,77,77,0.5);
+      border-color:rgba(155,155,155,0.5);
       box-shadow:
         0 16px 40px rgba(0,0,0,0.8),
-        0 0 32px rgba(255,77,77,0.25);
+        0 0 32px rgba(155,155,155,0.25);
     }
 
     .top10-info {
@@ -518,33 +518,12 @@
     .top10-title {
       font-size:10px;
       font-weight:800;
-      color:#fff;
+      color:#ffffff;
       white-space:nowrap;
       overflow:hidden;
       text-overflow:ellipsis;
     }
 
-    /* FIRST CARD (rank 1) — pi gwo */
-    .top10-card:first-child .top10-num {
-      font-size:130px;
-      -webkit-text-stroke-color:rgba(255,77,77,0.4);
-    }
-    .top10-card:first-child .top10-poster {
-      width:150px;
-      height:225px;
-      border-color:rgba(255,77,77,0.4);
-      box-shadow:
-        0 14px 40px rgba(0,0,0,0.8),
-        0 0 24px rgba(255,77,77,0.2);
-    }
-    .top10-card:first-child:hover .top10-poster {
-      box-shadow:
-        0 20px 50px rgba(0,0,0,0.9),
-        0 0 40px rgba(255,77,77,0.4);
-    }
-    .top10-card:first-child:hover .top10-num {
-      -webkit-text-stroke-color:var(--accent);
-    }
 
     /* EMPTY */
     .no-result {
@@ -558,7 +537,7 @@
     /* SEARCH */
     .search-layer {
       position:fixed; inset:0; z-index:300;
-      background:rgba(6,6,8,0.88);
+      background:rgba(6,6,6,0.88);
       backdrop-filter:blur(26px);
       display:none; padding:84px 20px 20px;
       justify-content:center; align-items:flex-start;
@@ -598,7 +577,7 @@
       display:flex; justify-content:space-around;
       padding:10px 14px;
       padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));
-      background:rgba(8,8,10,0.86);
+      background:rgba(8,8,8,0.86);
       backdrop-filter:blur(28px) saturate(160%);
       -webkit-backdrop-filter:blur(28px) saturate(160%);
       border-top:1px solid var(--line);
@@ -612,7 +591,7 @@
     }
     .nav-item .svg { width:20px; height:20px; }
     .nav-item.on { color:var(--accent); }
-    .nav-item.on .svg { filter:drop-shadow(0 0 8px rgba(255,77,77,0.7)); }
+    .nav-item.on .svg { filter:drop-shadow(0 0 8px rgba(155,155,155,0.7)); }
     .nav-item:hover { color:var(--ink); }
 
     /* RESPONSIVE */
@@ -630,8 +609,6 @@
       /* Top 10 mobile */
       .top10-num { font-size:80px; -webkit-text-stroke:2.5px rgba(255,255,255,0.18); margin-right:-20px; letter-spacing:-8px; }
       .top10-poster { width:100px; height:150px; }
-      .top10-card:first-child .top10-num { font-size:96px; }
-      .top10-card:first-child .top10-poster { width:115px; height:172px; }
       .top10-rail { margin:0 -14px; padding-left:14px; padding-right:14px; }
     }
     @media (max-width:380px) {
@@ -641,31 +618,231 @@
       .hero-frame { height:150px; max-height:18vh; }
       .top10-num { font-size:68px; -webkit-text-stroke:2px rgba(255,255,255,0.18); margin-right:-16px; }
       .top10-poster { width:88px; height:132px; }
-      .top10-card:first-child .top10-num { font-size:84px; }
-      .top10-card:first-child .top10-poster { width:100px; height:150px; }
     }
   </style>
+
+  <style id="wl-css">
+  html.wl-lock,html.wl-lock body{overflow:hidden}
+  #welcome{position:fixed;inset:0;z-index:9999;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#1d1d21,#050506 65%);cursor:pointer;transition:opacity .7s,transform .7s,visibility .7s}
+  #welcome.out{opacity:0;visibility:hidden;transform:scale(1.2)}
+  #wlCv{position:absolute;inset:0;width:100%;height:100%;transition:opacity .6s}
+  .wl-logo{position:absolute;top:40%;left:0;right:0;transform:translateY(-50%);text-align:center;font-weight:900;letter-spacing:-.045em;white-space:nowrap;line-height:1.1;opacity:0;transition:opacity .5s}
+  .wl-logo span{background:linear-gradient(105deg,#d9d9de 40%,#fff 50%,#d9d9de 60%);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+  .wl-logo b{color:#e50914;text-shadow:0 0 34px rgba(229,9,20,.7)}
+  .formed #wlCv{opacity:0}.formed .wl-logo{opacity:1}
+  .formed .wl-logo span{animation:wlSheen 1.4s .2s both}
+  .wl-ring{position:absolute;top:40%;left:50%;width:120px;height:120px;margin:-60px;border-radius:50%;border:2px solid #e50914;opacity:0}
+  .formed .wl-ring{animation:wlRing 1.1s ease-out both}
+  .formed .wl-ring+.wl-ring{animation-delay:.18s;border-color:#fff}
+  .wl-text{position:absolute;top:calc(40% + 62px);left:16px;right:16px;text-align:center}
+  .wl-text>*{opacity:0;transform:translateY(24px);filter:blur(8px)}
+  .formed .wl-text>*{animation:wlLine .8s cubic-bezier(.2,.8,.2,1) forwards}
+  .wl-tag{font-size:clamp(15px,4.4vw,26px);font-weight:700;color:#fff;letter-spacing:.04em}
+  .wl-q{margin-top:8px;font-size:13px;color:#9a9aa0}
+  .formed .wl-q{animation-delay:.4s}
+  .wl-load{width:min(210px,55vw);height:3px;margin:28px auto 0;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden}
+  .formed .wl-load{animation-delay:.7s}
+  .wl-load::after{content:'';display:block;height:100%;background:linear-gradient(90deg,#7a050b,#e50914,#ff6a6f);transform:scaleX(0);transform-origin:left}
+  .formed .wl-load::after{animation:wlBar 2s .8s cubic-bezier(.5,0,.3,1) forwards}
+  .wl-team{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(30px + env(safe-area-inset-bottom,0px));white-space:nowrap;padding:10px 18px;border-radius:40px;background:linear-gradient(160deg,rgba(170,175,188,.2),rgba(20,21,26,.5));border:1px solid rgba(255,255,255,.15);font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#aaa}
+  .wl-team b{color:#fff}
+  @keyframes wlSheen{from{background-position:100% 0}to{background-position:0 0}}
+  @keyframes wlRing{0%{opacity:.9;transform:scale(.3)}100%{opacity:0;transform:scale(7)}}
+  @keyframes wlLine{to{opacity:1;transform:none;filter:blur(0)}}
+  @keyframes wlBar{to{transform:scaleX(1)}}
+  .wl-load{width:auto!important;height:auto!important;margin:30px auto 0!important;background:none!important;overflow:visible!important}
+  .wl-load::after{display:none!important}
+  .wl-orb{position:relative;width:104px;height:104px;margin:0 auto;border-radius:50%;background:linear-gradient(160deg,rgba(170,175,188,.22),rgba(15,16,20,.6));box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 16px 40px rgba(0,0,0,.6),0 0 46px rgba(229,9,20,.3);display:grid;place-items:center}
+  .wl-orb::before{content:'';position:absolute;inset:-12px;border-radius:50%;border:1px solid transparent;border-top-color:rgba(255,255,255,.55);border-bottom-color:rgba(229,9,20,.8);animation:wlSpin 1.6s linear infinite}
+  .wl-orb svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);fill:none;stroke-width:4;stroke-linecap:round}
+  .wl-orb .t{stroke:rgba(255,255,255,.1)}
+  .wl-orb .p{stroke:#e50914;stroke-dasharray:100;stroke-dashoffset:100;filter:drop-shadow(0 0 5px #e50914)}
+  .wl-orb span{font-size:13px;font-weight:700;color:#8e8e93}
+  .wl-orb b{font-size:26px;color:#fff;font-variant-numeric:tabular-nums}
+  #wlStep{margin-top:22px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#8e8e93}
+  .wl-aura{position:absolute;inset:0;overflow:hidden}
+  .wl-aura i{position:absolute;width:70vmax;height:70vmax;border-radius:50%;left:-30vmax;top:-30vmax;background:radial-gradient(circle,rgba(229,9,20,.22),transparent 62%);animation:wlDrift 6s ease-in-out infinite alternate}
+  .wl-aura i+i{left:auto;top:auto;right:-30vmax;bottom:-30vmax;background:radial-gradient(circle,rgba(170,175,188,.18),transparent 62%);animation-delay:-3s}
+  @keyframes wlSpin{to{transform:rotate(360deg)}}
+  @keyframes wlDrift{to{transform:translate(14vmax,10vmax) scale(1.15)}}
+  @media(max-height:560px){.wl-team{display:none}.wl-orb{width:76px;height:76px}}
+  #welcome{background:#060607}
+  .wl-aura i{opacity:.7}.wl-aura i+i{display:none}
+  .wl-tag{font-weight:600;letter-spacing:.34em!important;text-transform:uppercase;font-size:clamp(11px,3.2vw,16px)!important}
+  .wl-orb{width:auto!important;height:auto!important;background:none!important;box-shadow:none!important;display:block!important;max-width:240px}
+  .wl-orb::before,.wl-orb svg circle.t{display:none}
+  .wl-orb svg{display:none}
+  .wl-orb span{display:block;margin-top:12px;font-size:11px}
+  .wl-orb b{font-size:13px}
+  .wl-bar{height:2px;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+  .wl-bar i{display:block;height:100%;width:100%;background:#e50914;box-shadow:0 0 10px #e50914;transform-origin:left;transform:scaleX(0)}
+  #wlStep{margin-top:4px!important;font-size:10px!important}
+  .wl-team{background:none!important;border:0!important;text-align:center;line-height:2}
+  .wl-team small{display:block;font-size:9px;letter-spacing:.12em;color:#66666c}
+</style>
+<style id="nf">
+    :root{--bg:#0b0b0b;--surface:#181818;--surface-2:#232323;--accent:#878787;--accent-2:#979797}
+    .backdrop{background:var(--bg)}
+    .topbar{position:fixed;left:0;right:0;background:linear-gradient(rgba(0,0,0,.85),transparent);border:0;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background .3s}
+    .topbar.solid{background:rgba(11,11,11,.96)}
+    .brand-glyph{background:linear-gradient(150deg,#979797,#828282);border-radius:8px}
+    .brand-name em{color:var(--accent)}
+    .chip-btn,.avatar-btn{border-radius:8px}
+    .hero-zone{max-width:none;margin:0;padding:0}
+    .hero-frame{height:min(76vh,680px);max-height:none;min-height:430px;border:0;border-radius:0;box-shadow:none}
+    .hero-slide-bg{background-position:center 18%;animation:nfZoom 12s ease-out infinite alternate}
+    @keyframes nfZoom{from{transform:scale(1)}to{transform:scale(1.08)}}
+    .hero-slide::after{background:linear-gradient(to top,var(--bg) 2%,rgba(11,11,11,.65) 28%,transparent 62%),linear-gradient(to right,rgba(0,0,0,.6),transparent 60%)}
+    .hero-slide-body{padding:0 max(18px,4vw) 44px;gap:12px}
+    .hero-slide-title{font-size:clamp(32px,6vw,68px);line-height:1;letter-spacing:-.035em;max-width:12em;-webkit-line-clamp:2}
+    .hero-slide-meta{font-size:13px}
+    .hero-slide-meta .pill{background:none;border:0;padding:0 6px 0 0}
+    .hero-kicker{font-size:11px;background:none;border:0;border-left:4px solid var(--accent);border-radius:0;color:#ffffff;padding:0 0 0 8px}
+    .hero-watch-btn{font-size:15px;padding:12px 30px;border-radius:6px;box-shadow:none}
+    .hero-watch-btn .svg{width:15px;height:15px}
+    .hero-dots{bottom:20px;right:max(18px,4vw)}
+    .hero-timer{display:none}
+    .filter-rail,.zone{max-width:none}
+    .filter-rail{margin-top:0}
+    .filter{border-radius:40px;background:transparent;border-color:rgba(255,255,255,.3);color:#dddddd}
+    .filter.on{background:#ffffff;color:#000000;box-shadow:none}
+    .block-title .mark,.block-title .tag{display:none}
+    .block-link{background:none;border:0;color:#aaaaaa}
+    .rail,.mosaic{gap:6px}
+    .tile{border-radius:5px;border:0}
+    .tile:hover{transform:scale(1.09);box-shadow:0 16px 36px rgba(0,0,0,.8);border-color:transparent}
+    .rail{padding:14px 0}
+    .rail .tile{flex-basis:165px}
+    .top10-rail{gap:10px;scroll-padding:0 18px}
+    .top10-num{width:auto;font-size:176px;line-height:.78;letter-spacing:-.11em;color:var(--bg);-webkit-text-stroke:3px #747474;margin:0 -18px 0 0}
+    .top10-card:hover .top10-num{-webkit-text-stroke-color:#ffffff;filter:none}
+    .top10-card{transition:transform .3s}
+    .top10-card:hover{transform:scale(1.07);z-index:3}
+    .top10-poster{width:128px;height:192px;border:0;border-radius:5px}
+    .bottom-nav{background:rgba(11,11,11,.96)}
+    .nav-item.on{color:#ffffff}.nav-item.on .svg{filter:none}
+    .nf-up{opacity:0;transform:translateY(40px)}
+    .nf-up.in{opacity:1;transform:none;transition:.7s cubic-bezier(.2,.8,.2,1)}
+    @media(max-width:768px){
+      .hero-frame{height:66vh;max-height:none}
+      .hero-slide-body{align-items:center;text-align:center;padding-bottom:40px}
+      .hero-slide-body>*{align-self:center}
+      .hero-dots{left:0;right:0;justify-content:center;bottom:14px}
+      .rail .tile{flex-basis:118px}
+      .top10-num{font-size:128px;-webkit-text-stroke-width:2px;margin-right:-12px}
+      .top10-poster{width:96px;height:144px}
+    }
+  </style>
+<style id="gnav-css">
+  .gnav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:90;width:min(440px,calc(100% - 24px));display:flex;gap:4px;padding:6px;border-radius:40px;background:linear-gradient(160deg,rgba(175,175,175,.26),rgba(74,74,74,.32) 50%,rgba(21,21,21,.5));border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(255,255,255,.08),0 14px 34px rgba(0,0,0,.55);-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%)}
+  .gnav .gn-item{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px;border-radius:32px;color:rgba(255,255,255,.62);text-decoration:none;font-size:10px;font-weight:700;transition:transform .25s cubic-bezier(.34,1.56,.64,1),background .25s,color .2s}
+  .gnav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .gnav .gn-item.on{color:#ffffff;background:linear-gradient(160deg,rgba(255,255,255,.3),rgba(255,255,255,.1));box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+  .gnav .gn-item.on svg{fill:rgba(255,255,255,.22)}
+  .gnav .gn-item:active{transform:scale(.9)}
+  body{padding-bottom:104px!important}
+  .toast{bottom:100px!important}
+</style>
+<style id="mono">
+  .brand-glyph{background:linear-gradient(150deg,#f2f2f3,#8a8a90)!important;box-shadow:none}
+  .brand-glyph svg,.brand-glyph svg *{fill:#111!important}
+  .brand-name em{color:#e50914!important}
+  .filter.on{background:#e8e8ea!important;color:#111!important}
+  .tile-new,.tile-rank,.tile-heart.liked{background:#e8e8ea!important;color:#111!important;box-shadow:none}
+  .chip-btn{background:rgba(120,121,128,.28);border-color:rgba(255,255,255,.14);color:#eee}
+</style>
+<style id="gnav-red">.gnav .gn-item{position:relative}.gnav .gn-item.on::after{content:"";position:absolute;top:2px;width:18px;height:3px;border-radius:3px;background:#e50914;box-shadow:0 0 10px #e50914}</style>
+<style id="red">
+  .brand-name em,.wl-name b{color:#e50914!important}
+  .brand-glyph{background:linear-gradient(150deg,#ff3d47,#a5060f)!important;box-shadow:0 6px 18px rgba(229,9,20,.4)!important}
+  .brand-glyph svg,.brand-glyph svg *{fill:#fff!important}
+  .filter.on{background:linear-gradient(160deg,#ff3c44,#b0060f)!important;color:#fff!important;border-color:rgba(255,255,255,.3)!important}
+  .hero-watch-btn{background:linear-gradient(160deg,#ff3c44,#b0060f)!important;color:#fff!important;border-radius:40px!important;box-shadow:0 10px 26px rgba(229,9,20,.45)!important}
+  .hero-watch-btn svg{fill:#fff}
+  .hero-kicker{border-left-color:#e50914!important}
+  .hero-dot.on,.hero-dot.active{background:#e50914!important}
+  .block-title{border-left:4px solid #e50914;padding-left:10px}
+  .tile-new,.tile-heart.liked{background:#e50914!important;color:#fff!important}
+  .top10-num{-webkit-text-stroke-color:#e50914!important}
+  .tile:hover,.top10-card:hover .top10-poster{box-shadow:0 0 0 2px #e50914,0 16px 34px rgba(229,9,20,.3)!important}
+  .tile,.top10-poster{background-color:#2a0a0d!important}
+  .tile-frame,.tile-skel,.top10-poster{background:linear-gradient(160deg,#5c0f16,#1c0a0c)!important}
+  .tile-body{background:#1c0c0e!important}
+  .cw{padding:20px max(18px,4vw) 0}.cw[hidden]{display:none}
+  .cw h2{font-size:18px;border-left:4px solid #e50914;padding-left:10px;margin-bottom:12px}
+  .cw-row{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+  .cw-item{position:relative;flex:0 0 170px;background:#161618;border-radius:10px;overflow:hidden}
+  .cw-item a{color:inherit;text-decoration:none;display:block}
+  .cw-img{display:block;position:relative;aspect-ratio:16/10;background:linear-gradient(150deg,#4a0d12,#1a0b0d)}
+  .cw-img img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+  .cw-play{position:absolute;inset:0;margin:auto;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.55);border:1.5px solid #fff;display:grid;place-items:center}
+  .cw-play svg{width:18px;height:18px;fill:#fff}
+  .cw-bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:#555}.cw-bar i{display:block;height:100%;background:#e50914}
+  .cw-name{display:block;padding:9px 10px;font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cw-item button{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;border:0;background:rgba(0,0,0,.7);cursor:pointer;display:grid;place-items:center}
+  .cw-item button svg{width:13px;height:13px;stroke:#fff;stroke-width:2.5;fill:none}
+</style>
+<style id="cat">
+  .rail .tile{flex:0 0 132px}
+  .rail.big .tile{flex-basis:176px}
+  .rail .tile-body,.top10-info{display:none}
+  .rail .tile-frame{border-radius:8px;overflow:hidden}
+  .spot{position:relative;display:flex;align-items:flex-end;min-height:440px;max-height:70vh;border-radius:18px;overflow:hidden;color:#fff;text-decoration:none;border:1px solid rgba(229,9,20,.35);background:#1c0a0c}
+  .spot-art{position:absolute;inset:0;background-size:cover;background-position:center 20%;transition:transform .8s}
+  .spot:hover .spot-art{transform:scale(1.05)}
+  .spot::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(8,4,5,.96))}
+  .spot-body{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;width:100%;padding:24px 18px}
+  .spot-body small{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#ff6a70;font-weight:800}
+  .spot-body strong{font-size:clamp(26px,6vw,46px);line-height:1.05;letter-spacing:-.03em}
+  .spot-body em{font-style:normal;font-size:13px;color:#ccc}
+  .spot-btn{display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding:11px 28px;border-radius:40px;font-weight:800;font-size:14px;background:linear-gradient(160deg,#ff3c44,#b0060f)}
+  .spot-btn .svg{width:14px;height:14px}
+  .load-more{display:block;width:100%;margin-top:14px;padding:14px;border-radius:40px;border:1px solid rgba(229,9,20,.5);background:rgba(229,9,20,.14);color:#fff;font:inherit;font-weight:800;font-size:13px;text-align:center;text-decoration:none;cursor:pointer}
+  @media(max-width:768px){.rail .tile{flex-basis:112px}.rail.big .tile{flex-basis:150px}}
+</style>
+<style id="liquid">
+  .topbar,.chip-btn,.avatar-btn,.filter,.hero-watch-btn,.hero-dot,.bottom-nav,.block-link,.search-shell,.footer-glass{
+    background:linear-gradient(160deg,rgba(200,204,214,.22),rgba(70,74,84,.18) 48%,rgba(229,9,20,.14))!important;
+    border:1px solid rgba(255,255,255,.22)!important;
+    -webkit-backdrop-filter:blur(16px) saturate(180%)!important;backdrop-filter:blur(16px) saturate(180%)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -10px 22px rgba(229,9,20,.12),0 10px 26px rgba(0,0,0,.45)!important;
+    position:relative;overflow:hidden}
+  .bottom-nav{border-radius:40px!important;left:50%!important;transform:translateX(-50%);width:min(440px,calc(100% - 24px));bottom:calc(12px + env(safe-area-inset-bottom,0px))!important;animation:liquidFloat 5s ease-in-out infinite}
+  .bottom-nav::before,.chip-btn::before,.filter::before{content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-18deg);animation:liquidSheen 4.5s ease-in-out infinite;pointer-events:none}
+  .filter.on{background:linear-gradient(160deg,rgba(255,70,78,.75),rgba(150,6,15,.7))!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 0 22px rgba(229,9,20,.55)!important}
+  .tile,.top10-poster,.hero-frame{box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08)}
+  .tile:hover,.top10-card:hover .top10-poster{box-shadow:0 0 0 1px rgba(255,255,255,.3),0 0 28px rgba(229,9,20,.5)!important}
+  .liquid-blob{position:fixed;z-index:-1;width:52vmax;height:52vmax;border-radius:50%;filter:blur(70px);opacity:.35;pointer-events:none;background:radial-gradient(circle,rgba(229,9,20,.8),transparent 70%);animation:blobDrift 14s ease-in-out infinite alternate}
+  .liquid-blob.b2{background:radial-gradient(circle,rgba(170,175,190,.6),transparent 70%);left:auto;right:-20vmax;top:50vh;animation-duration:18s;animation-delay:-6s}
+  @keyframes liquidFloat{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-6px)}}
+  @keyframes liquidSheen{0%{left:-60%}55%,100%{left:130%}}
+  @keyframes blobDrift{to{transform:translate(12vw,8vh) scale(1.15)}}
+  .filter{flex-shrink:0!important;white-space:nowrap!important;padding:9px 18px!important;min-width:max-content}
+  .filter-track{gap:8px}
+  @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
+</style>
+<div class="liquid-blob" aria-hidden="true"></div><div class="liquid-blob b2" aria-hidden="true"></div>
 </head>
 <body>
 
-<!-- SPLASH -->
-<div id="splash">
-  <div class="splash-logo">
-    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="splashGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stop-color="#ff4d4d"/>
-          <stop offset="50%" stop-color="#ff8a3d"/>
-          <stop offset="100%" stop-color="#ffd166"/>
-        </linearGradient>
-      </defs>
-      <polygon points="6 3 20 12 6 21 6 3" fill="url(#splashGrad)"/>
-    </svg>
-    <div class="splash-ring"></div>
+<!-- WELCOME -->
+<div id="welcome" role="status" aria-label="Welcome to BLAST FLIX. Your Multiverse Streaming.">
+  <div class="wl-aura" aria-hidden="true"><i></i><i></i></div>
+  <canvas id="wlCv" aria-hidden="true"></canvas>
+    <div class="wl-logo" id="wlLogo" aria-hidden="true"><span>BLAST</span> <b>FLIX</b></div>
+  <div class="wl-text">
+    <p class="wl-tag">Your Multiverse Streaming</p>
+    <p class="wl-q">Enjoy best quality streaming</p>
+    <div class="wl-load">
+      <div class="wl-orb">
+        <div class="wl-bar"><i id="wlFill"></i></div>
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="t" cx="50" cy="50" r="44"/><circle class="p" id="wlArc" cx="50" cy="50" r="44" pathLength="100"/></svg>
+        <span><b id="wlPct">0</b>%</span>
+      </div>
+      <p id="wlStep">Ouverture du multivers</p>
+    </div>
   </div>
-  <div class="splash-brand">BLAST<em>FLIX</em></div>
-  <div class="splash-tag">Chargement du catalogue</div>
-  <div class="splash-bar"><div class="splash-bar-fill"></div></div>
+  <div class="wl-team">Powered by <b>BLAST TEAM</b> !<small>© 2026 Tous droits réservés · @faketech</small></div>
 </div>
 
 <div class="backdrop"></div>
@@ -674,7 +851,7 @@
 <header class="topbar">
   <a href="index.html" class="brand">
     <div class="brand-glyph">
-      <svg viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3" fill="#120a05"/></svg>
+      <svg viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3" fill="#0b0b0b"/></svg>
     </div>
     <span class="brand-name">BLAST<em>FLIX</em></span>
   </a>
@@ -768,6 +945,10 @@
 </div>
 
 <!-- CONTENT -->
+<section class="cw" id="cw" hidden>
+  <h2>Continuer à regarder</h2>
+  <div class="cw-row" id="cwRow"></div>
+</section>
 <main class="zone" id="feed"></main>
 
 <!-- SEARCH -->
@@ -782,37 +963,95 @@
 </div>
 
 <!-- NAV -->
-<nav class="bottom-nav">
-  <a href="index.html" class="nav-item on">
-    <svg class="svg" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
-    <span>Accueil</span>
-  </a>
-  <a href="movies.html" class="nav-item">
-    <svg class="svg" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></svg>
-    <span>Films</span>
-  </a>
-  <a href="profile.html" class="nav-item">
-    <svg class="svg" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-    <span>Profil</span>
-  </a>
-  <a href="#" class="nav-item" onclick="event.preventDefault();">
-    <svg class="svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-    <span>Réglages</span>
-  </a>
-</nav>
+<style id="bf-foot-css">
+  .bf-foot{text-align:center;padding:36px 16px 14px;line-height:1.7}
+  .bf-foot strong{display:block;font-size:clamp(34px,11vw,64px);font-weight:900;letter-spacing:-.045em;background:linear-gradient(90deg,#e50914,#ff7a18,#ffd60a,#30d158,#0a84ff,#bf5af2,#ff375f,#e50914);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:bfRainbow 6s linear infinite}
+  .bf-foot i{display:block;height:3px;width:130px;margin:6px auto 12px;border-radius:3px;background:linear-gradient(90deg,#e50914,#ffd60a,#30d158,#0a84ff,#bf5af2)}
+  .bf-foot p{font-size:12px;color:#9a9aa0}
+  .bf-foot b{color:#e50914}
+  @keyframes bfRainbow{to{background-position:-200% 0}}
+  @media(prefers-reduced-motion:reduce){.bf-foot strong{animation:none}}
+</style>
+<footer class="bf-foot"><strong>BLAST FLIX</strong><i></i><p>© 2026 · Tous droits réservés à BLAST FLIX</p><p>Creator <b>@faketech</b></p></footer>
+<nav class="gnav" aria-label="Navigation"><a href="index.html" class="gn-item on" data-k="home" aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-5a3 3 0 0 0-6 0v5H5.5A1.5 1.5 0 0 1 4 19z"/></svg><span>Accueil</span></a><a href="movies.html" class="gn-item" data-k="explore"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.2 5.4-5.4 2.2 2.2-5.4z"/></svg><span>Explorer</span></a><a href="profile.html" class="gn-item" data-k="user"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.800-6 7.500-6s6.700 2 7.500 6"/></svg><span>Profil</span></a><a href="profile.html#settings" class="gn-item" data-k="set"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.8"/><circle cx="8" cy="17" r="2.8"/></svg><span>Réglages</span></a></nav>
 
 <script>
-/* SPLASH */
-window.addEventListener('load', () => {
-  setTimeout(() => {
-    const s = document.getElementById('splash');
-    if (s) { s.classList.add('done'); setTimeout(() => s.remove(), 700); }
-  }, 2200);
-});
-setTimeout(() => {
-  const s = document.getElementById('splash');
-  if (s && !s.classList.contains('done')) { s.classList.add('done'); setTimeout(() => s.remove(), 700); }
-}, 4000);
+/* WELCOME : des particules forment le logo */
+(() => {
+  const el = document.getElementById('welcome'), root = document.documentElement;
+  try {
+    if (sessionStorage.getItem('blastflix_welcomed')) { el.remove(); return; }
+    sessionStorage.setItem('blastflix_welcomed', '1');
+  } catch {}
+  root.classList.add('wl-lock');
+  const cv = document.getElementById('wlCv'), x = cv.getContext('2d'), logo = document.getElementById('wlLogo');
+  const W = innerWidth, H = innerHeight, r = Math.min(devicePixelRatio || 1, 2);
+  cv.width = W*r; cv.height = H*r; x.setTransform(r,0,0,r,0,0);
+  const fs = Math.min(130, W*.14);
+  logo.style.fontSize = fs + 'px';
+
+  // Points du texte
+  const off = document.createElement('canvas'); off.width = W; off.height = H;
+  const o = off.getContext('2d', {willReadFrequently:true});
+  o.font = `900 ${fs}px Inter, -apple-system, Arial, sans-serif`; o.textBaseline = 'middle';
+  const sp = fs*.24, w1 = o.measureText('BLAST').width, w2 = o.measureText('FLIX').width, x0 = (W - w1 - sp - w2)/2;
+  o.fillStyle = '#fff'; o.fillText('BLAST', x0, H*.4);
+  o.fillStyle = '#f00'; o.fillText('FLIX', x0 + w1 + sp, H*.4);
+  const d = o.getImageData(0,0,W,H).data, step = Math.max(3, Math.round(fs/30)), pts = [];
+  for (let y = 0; y < H; y += step) for (let i = 0; i < W; i += step) {
+    const k = (y*W + i)*4;
+    if (d[k+3] > 128) {
+      const a = Math.random()*6.283, far = Math.max(W,H)*(.5 + Math.random()*.5);
+      pts.push({tx:i, ty:y, sx:W/2 + Math.cos(a)*far, sy:H*.4 + Math.sin(a)*far, c:d[k+1] < 128 ? '#e50914' : '#e4e4e8', l:Math.random()*.35});
+    }
+  }
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let raf, start, formed = false, done = false;
+  function draw(t) {
+    start ??= t;
+    const p = calm ? 2 : (t - start)/1700;
+    x.clearRect(0,0,W,H);
+    for (const q of pts) {
+      const k = Math.min(1, Math.max(0, (p - q.l)/.65)), e = 1 - Math.pow(1-k, 4);
+      x.globalAlpha = .15 + k*.85; x.fillStyle = q.c;
+      x.fillRect(q.sx + (q.tx - q.sx)*e, q.sy + (q.ty - q.sy)*e, step*.72, step*.72);
+    }
+    if (p >= 1.05 && !formed) { formed = true; el.classList.add('formed'); load(); }
+    if (p < 1.6) raf = requestAnimationFrame(draw);
+  }
+  raf = requestAnimationFrame(draw);
+  function load() {
+    const pct = document.getElementById('wlPct'), arc = document.getElementById('wlArc'), step = document.getElementById('wlStep');
+    const t0 = performance.now();
+    (function tick(t) {
+      const k = Math.min(1, Math.max(0, (t - t0 - 500)/3000));
+      const v = Math.round((k < .5 ? 2*k*k : 1 - Math.pow(-2*k + 2, 2)/2) * 100);
+      pct.textContent = v; arc.style.strokeDashoffset = 100 - v; document.getElementById('wlFill').style.transform = `scaleX(${v/100})`;
+      step.textContent = v < 40 ? 'Ouverture du multivers' : v < 80 ? 'Chargement des films' : v < 100 ? 'Presque prêt' : 'Bienvenue';
+      if (k < 1 && !done) requestAnimationFrame(tick); else if (!done) setTimeout(close, 450);
+    })(t0);
+  }
+  function close() {
+    if (done) return; done = true;
+    cancelAnimationFrame(raf);
+    el.classList.add('out'); root.classList.remove('wl-lock');
+    setTimeout(() => el.remove(), 750);
+  }
+  el.addEventListener('click', close);
+  setTimeout(close, 8000);   // sécurité
+})();
+
+/* Barre du haut + effet flow up */
+(() => {
+  const bar = document.querySelector('.topbar');
+  const paint = () => bar.classList.toggle('solid', scrollY > 40);
+  addEventListener('scroll', paint, {passive:true}); paint();
+  if (!('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }));
+  const feed = document.getElementById('feed');
+  const watch = () => feed.querySelectorAll('.block:not(.nf-up)').forEach(b => { b.classList.add('nf-up'); io.observe(b); });
+  document.addEventListener('DOMContentLoaded', () => { watch(); new MutationObserver(watch).observe(feed, {childList:true}); });
+})();
 
 /* HERO */
 const HERO = (() => {
@@ -932,359 +1171,106 @@ const CATALOG = [
   { id:"wednesday", subjectId:"9028867555875774472", title:"Wednesday", poster:"https://pbcdnw.aoneroom.com/image/2025/11/02/0dbb4e91afb214a1ccebb8a9aa93ce35.jpg", year:"2022", rating:"8.0", type:"series", genre:"Series", detailPath:"wednesday-urChTxajYKa", desc:"Wednesday Addams student." }
 ];
 
-const I = {
-  star: '<svg class="svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
-  heart: '<svg class="svg" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
-  chev: '<svg class="svg" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>',
-  crown: '<svg class="svg" viewBox="0 0 24 24"><path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7z"/></svg>',
-  fire: '<svg class="svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z"/></svg>',
-  clap: '<svg class="svg" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></svg>',
-  search: '<svg class="svg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>',
-  play: '<svg class="svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="5 3 19 12 5 21 5 3"/></svg>',
-  trophy: '<svg class="svg" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>'
-};
+/* Catalogue complet, ajouté sans doublons */
+const FULL = [
+  // ===== INDEX (50 bèl fim) =====
+  { subjectId:"4548438624232169480", title:"The Grinch", poster:"https://pbcdnw.aoneroom.com/image/2023/02/15/0b5a669e3716664cf67b0ad980aeb73b.jpg", year:"2018", rating:"6.4", type:"movie", genre:"Animation", detailPath:"the-grinch-GJEj1FCTZp5", desc:"A grumpy Grinch plots to ruin Christmas." },
+  { subjectId:"2634029642214166320", title:"A Christmas Carol", poster:"https://pbcdnw.aoneroom.com/image/2025/11/01/8e2024d4d94793bcd674ccf44ccfea56.jpg", year:"2009", rating:"6.8", type:"movie", genre:"Animation", detailPath:"a-christmas-carol-w8qlYXMSz83", desc:"Ebenezer Scrooge is visited by three Christmas spirits." },
+  { subjectId:"7753995911654967800", title:"The Polar Express", poster:"https://pbcdnw.aoneroom.com/image/2025/11/01/d7342e9116966372e9480381b71c7a10.jpg", year:"2004", rating:"6.6", type:"movie", genre:"Animation", detailPath:"the-polar-express-CjI3akMnNe9", desc:"A young boy embarks on a magical adventure to the North Pole." },
+  { subjectId:"3578565637020569624", title:"Diary of A Wimpy Kid Christmas: The Last Straw", poster:"https://pbcdnw.aoneroom.com/image/2025/12/03/152264464e2e2bd1fb2a747d2fb5bf34.jpg", year:"2025", rating:"7.1", type:"movie", genre:"Animation", detailPath:"diary-of-a-wimpy-kid-christmas-the-last-straw-Gvx3KPQRlg4", desc:"Greg must impress Holly Hills." },
+  { subjectId:"3344346067511956200", title:"WondLa", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/eec0976ca036d8a41ce2c7a501a56780.jpg", year:"2024", rating:"7.5", type:"series", genre:"Animation", detailPath:"wondla-CfmbYXH83Z3", desc:"A young woman tries to figure out her place." },
+  { subjectId:"1545308682756443088", title:"Jurassic World: Chaos Theory", poster:"https://pbcdnw.aoneroom.com/image/2025/12/03/ca2298c11deb69ee1b1db062fec07274.jpg", year:"2024", rating:"7.5", type:"series", genre:"Animation", detailPath:"jurassic-world-chaos-theory-gSbqlWRw9Q1", desc:"The Camp Cretaceous gang unravels a global conspiracy." },
+  { subjectId:"6172272644495658000", title:"The Mighty Nein", poster:"https://pbcdnw.aoneroom.com/image/2025/10/28/0ab699b11fd4010b01c4c02b16fab812.jpg", year:"2025", rating:"6.5", type:"series", genre:"Animation", detailPath:"the-mighty-nein-aRomIcB4Xl7", desc:"Criminals must prevent the kingdom from chaos." },
+  { subjectId:"3365868962528515104", title:"Record of Ragnarok", poster:"https://pbcdnw.aoneroom.com/image/2025/12/02/dfc211906092e6a8bed4b6485d670ddd.jpg", year:"2021", rating:"6.5", type:"series", genre:"Anime", detailPath:"record-of-ragnarok-c2czqBmID04", desc:"Gods decide humanity must be extinct." },
+  { subjectId:"5179348510898013008", title:"Tomb Raider: The Legend of Lara Croft", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/65c48c2b3e465bec97c9d93790ce5cb7.jpg", year:"2024", rating:"5.5", type:"series", genre:"Animation", detailPath:"tomb-raider-the-legend-of-lara-croft-SH8Ub1dtBa6", desc:"Lara Croft confronts her traumatic past." },
+  { subjectId:"144265366439707640", title:"One Battle After Another", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/19c186991294a590412ee734350cad0c.jpg", year:"2025", rating:"8.2", type:"movie", genre:"Action", detailPath:"one-battle-after-another-AorB0GGJEa", desc:"Ex-revolutionaries reunite to rescue a daughter." },
+  { subjectId:"407974060606504992", title:"The Family Plan 2", poster:"https://pbcdnw.aoneroom.com/image/2025/12/02/873fd90dff1123846fe6cc34c1010f10.jpg", year:"2025", rating:"5.6", type:"movie", genre:"Action", detailPath:"the-family-plan-2-YctPw7Aw8u", desc:"Dan wants quality time with his kids." },
+  { subjectId:"1740329846154085032", title:"The Family Plan", poster:"https://pbcdnw.aoneroom.com/image/2025/11/02/44b4bb2b8981eb13b9ce374e1d0f6df5.jpg", year:"2023", rating:"6.3", type:"movie", genre:"Action", detailPath:"the-family-plan-4KeFZScJy42", desc:"A former assassin living as a suburban dad." },
+  { subjectId:"3551015833440864784", title:"Resurrection Road", poster:"https://pbcdnw.aoneroom.com/image/2025/11/02/4dbb392a0c402c393bd4459395a18150.jpg", year:"2025", rating:"5.9", type:"movie", genre:"Action", detailPath:"resurrection-road-2DPUL5NGje4", desc:"Elite squad led by ex-slave Barabbas." },
+  { subjectId:"5354442815432983440", title:"The Great Flood", poster:"https://pbcdnw.aoneroom.com/image/2025/12/01/7adc70e408e9dc6a418514beaa7f97ec.jpg", year:"2025", rating:"8.7", type:"movie", genre:"Action", detailPath:"the-great-flood-4Q3rir6pxn6", desc:"A disastrous great flood sweeps the planet." },
+  { subjectId:"6543511268924743688", title:"Batman Returns", poster:"https://pbcdnw.aoneroom.com/image/2025/11/01/5c28e8bd6737c8240414503bbf79fa54.jpg", year:"1992", rating:"7.1", type:"movie", genre:"Action", detailPath:"batman-returns-WNIc4nLlnN7", desc:"Batman deals with Penguin and Catwoman." },
+  { subjectId:"4923184478689855992", title:"Die Hard 2", poster:"https://pbcdnw.aoneroom.com/image/2025/11/01/7cb05853b2133cb1d5c0fb00ab751829.jpg", year:"1990", rating:"7.2", type:"movie", genre:"Action", detailPath:"die-hard-2-GNgIXzHeGR5", desc:"John McClane saves hundreds of lives." },
+  { subjectId:"8759851328492438440", title:"Train Dreams", poster:"https://pbcdnw.aoneroom.com/image/2025/11/17/ad421550a04b88b8696a04264ec5a37c.jpg", year:"2025", rating:"7.7", type:"movie", genre:"Drama", detailPath:"train-dreams-OJyRf09d6ra", desc:"Portrait of logger Robert Grainier." },
+  { subjectId:"4326134359691510608", title:"Love, Lust & Other Things", poster:"https://pbcdnw.aoneroom.com/image/2025/11/10/df4d08e143c4f5a96d71da4804062c16.jpg", year:"2023", rating:"8.7", type:"movie", genre:"Drama", detailPath:"love-lust-and-other-things-YEBc3qXJz95", desc:"A divorced woman finds herself." },
+  { subjectId:"1409391957499169288", title:"LOVE IN EVERY WORD 2", poster:"https://pbcdnw.aoneroom.com/image/2025/10/27/24c90921fb4c785f0f74ca9a8e800616.jpeg", year:"2025", rating:"6.5", type:"movie", genre:"Drama", detailPath:"love-in-every-word-2-YErqWLR17G1", desc:"The Wedding." },
+  { subjectId:"5557188829699866736", title:"Love In Every Word", poster:"https://pbcdnw.aoneroom.com/image/2025/10/27/5d5ef6e5932c6f964d8066351743225f.jpeg", year:"2025", rating:"6.0", type:"movie", genre:"Drama", detailPath:"love-in-every-word-mn60vIZYvC6", desc:"Love In Every Word." },
+  { subjectId:"4322477612187765392", title:"MILES AWAY FROM HOME", poster:"https://pbcdnw.aoneroom.com/image/2025/11/24/d57dd6994404e21d2512465eebda075c.jpeg", year:"2025", rating:"6.7", type:"movie", genre:"Drama", detailPath:"miles-away-from-home-uJVxrkAZi95", desc:"MILES AWAY FROM HOME." },
+  { subjectId:"9072045687273147024", title:"Tell Me Softly", poster:"https://pbcdnw.aoneroom.com/image/2025/12/01/c265dc32cae2f68587eec454a78c6ffc.jpg", year:"2025", rating:"6.3", type:"movie", genre:"Drama", detailPath:"tell-me-softly-GvNwkL34aOa", desc:"Kamila's life turns upside down." },
+  { subjectId:"1548711178933884504", title:"10 Dance", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/981d2a25b771c10bfcf60d0d106c4bdc.jpg", year:"2025", rating:"6.5", type:"movie", genre:"Drama", detailPath:"10-dance-4srmfN27pQ1", desc:"Two expert dancers master each other's styles." },
+  { subjectId:"1163978523174912112", title:"Ajosepo", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/b04aa69cc737d9c8b23dd69b60cf2f13.jpg", year:"2024", rating:"8.8", type:"movie", genre:"Comedy", detailPath:"ajosepo-qvhGAD62Zn1", desc:"Family tensions on the eve of a wedding." },
+  { subjectId:"8857965935064499248", title:"Playdate", poster:"https://pbcdnw.aoneroom.com/image/2025/10/28/edc4c3b20c646359da2ce17a49624c51.jpg", year:"2025", rating:"7.0", type:"movie", genre:"Comedy", detailPath:"playdate-mr2NLFPzlya", desc:"Brian has just been fired." },
+  { subjectId:"2843458714177258400", title:"Oh. What. Fun.", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/58f229187499f92b61c83d3c83ac3f2b.jpg", year:"2025", rating:"5.3", type:"movie", genre:"Comedy", detailPath:"oh-what-fun-CDwbQdp43o3", desc:"Claire plans a special Christmas." },
+  { subjectId:"4010544823357818704", title:"Jingle Bell Heist", poster:"https://pbcdnw.aoneroom.com/image/2025/12/03/9d9b457f3b7ce221b4f145199856e078.jpg", year:"2025", rating:"5.7", type:"movie", genre:"Comedy", detailPath:"jingle-bell-heist-AcvbGEWkgM4", desc:"Two strangers rob a department store." },
+  { subjectId:"3688012692507217704", title:"Love Actually", poster:"https://pbcdnw.aoneroom.com/image/2025/11/01/66674c56b50831cd9a05baa7b48fccc2.jpg", year:"2003", rating:"7.5", type:"movie", genre:"Comedy", detailPath:"love-actually-y94fACv8ro4", desc:"Eight couples in London before Christmas." },
+  { subjectId:"5260672975765916136", title:"Home Alone", poster:"https://pbcdnw.aoneroom.com/image/2025/11/01/628d4d8a9f5c798e41e6584298581a13.jpg", year:"1990", rating:"7.7", type:"movie", genre:"Comedy", detailPath:"home-alone-SdRNmP9WBg6", desc:"A boy defends his home against burglars." },
+  { subjectId:"5696096776340603272", title:"Wake Up Dead Man: A Knives Out Mystery", poster:"https://pbcdnw.aoneroom.com/image/2025/12/01/05b76b8516b25e3e270e8d6407e41780.jpg", year:"2025", rating:"8.0", type:"movie", genre:"Comedy", detailPath:"wake-up-dead-man-a-knives-out-mystery-udzfX0obMM6", desc:"Benoit Blanc returns." },
+  { subjectId:"3854326812578922640", title:"After the Hunt", poster:"https://pbcdnw.aoneroom.com/image/2025/11/21/40a1b8238733d1169d079a5e7af0fc7f.jpg", year:"2025", rating:"6.2", type:"movie", genre:"Crime", detailPath:"after-the-hunt-G9uUgYaRIA4", desc:"A college professor at a crossroads." },
+  { subjectId:"488603172416769952", title:"Roofman", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/e4639ad4c7e759e3385a3afc19157a57.jpg", year:"2025", rating:"7.2", type:"movie", genre:"Crime", detailPath:"roofman-axKcIQ4O5A", desc:"A criminal hides in a toy store." },
+  { subjectId:"3813785855525798528", title:"Domitilla: The Sequel", poster:"https://pbcdnw.aoneroom.com/image/2025/11/12/dd2b53beb63191803dd0a54f1bddc259.jpg", year:"2023", rating:"8.0", type:"movie", genre:"Crime", detailPath:"domitilla-the-sequel-IkpVGG8bJx4", desc:"Domitilla: The Sequel." },
+  { subjectId:"3725096513421442384", title:"Bugonia", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/cbb960d2b8053e40398372b031d7c6af.jpg", year:"2025", rating:"7.2", type:"movie", genre:"Sci-Fi", detailPath:"bugonia-WTd7eaSmwY2", desc:"A conspiracy theorist kidnaps a CEO." },
+  { subjectId:"6243981402900418232", title:"Home Alone 2: Lost in New York", poster:"https://pbcdnw.aoneroom.com/image/2025/11/01/69d198524358e91c600688b1bdf0c928.jpg", year:"1992", rating:"6.9", type:"movie", genre:"Adventure", detailPath:"home-alone-2-lost-in-new-york-WD9ZN64vfr7", desc:"Kevin boards a flight to NYC." },
+  { subjectId:"5818215316253462312", title:"Elf", poster:"https://pbcdnw.aoneroom.com/image/2025/11/01/e99797bc5226ae898ce4bf4badf5e467.jpg", year:"2003", rating:"7.1", type:"movie", genre:"Adventure", detailPath:"elf-4eQykofuNV6", desc:"Buddy travels to NYC to meet his father." },
+  { subjectId:"8992435016898596648", title:"A Wrinkle in Time", poster:"https://pbcdnw.aoneroom.com/image/2025/11/02/b2749a629f6e6282e75a6f359acf26b4.jpg", year:"2018", rating:"4.3", type:"movie", genre:"Adventure", detailPath:"a-wrinkle-in-time-ybrgzgLrhIa", desc:"Meg travels through space to find her father." },
+  { subjectId:"6998664604679571240", title:"The Herd", poster:"https://pbcdnw.aoneroom.com/image/2025/10/06/472f3a01a90a5ac784520745b22484ba.jpg", year:"2025", rating:"6.1", type:"movie", genre:"Thriller", detailPath:"the-herd-2hU5z5pXZk8", desc:"The Herd." },
+  { subjectId:"5110177139714851560", title:"High Infidelity", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/541b6773c2dd6eded80e28c97875a1ec.jpg", year:"2023", rating:"7.1", type:"movie", genre:"Thriller", detailPath:"high-infidelity-Ao9CQegFu56", desc:"Larissa discovers her husband's affair." },
+  { subjectId:"2727018929557326344", title:"Malice", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/9f245368e969cfbebf6e2f0d2f166dcc.jpg", year:"2025", rating:"5.8", type:"series", genre:"Thriller", detailPath:"malice-YIz16w5Mrf3", desc:"A tutor infiltrates a wealthy family." },
+  { subjectId:"3646928918696838480", title:"IT: Welcome to Derry", poster:"https://pbcdnw.aoneroom.com/image/2025/12/02/9e9b3aeb35ce26354b8092d9621b2c7a.jpg", year:"2025", rating:"7.7", type:"series", genre:"Fantasy", detailPath:"it-welcome-to-derry-UeZadKkYol4", desc:"A couple moves to Derry, Maine." },
+  { subjectId:"4956801153355891744", title:"Stranger Things", poster:"https://pbcdnw.aoneroom.com/image/2025/12/01/56d9b04173d90d3f74bb5a7e1112ed7e.jpg", year:"2016", rating:"8.6", type:"series", genre:"Drama", detailPath:"stranger-things-wsymkZvcaU5", desc:"Young friends witness supernatural forces." },
+  { subjectId:"9028867555875774472", title:"Wednesday", poster:"https://pbcdnw.aoneroom.com/image/2025/11/02/0dbb4e91afb214a1ccebb8a9aa93ce35.jpg", year:"2022", rating:"8.0", type:"series", genre:"Comedy", detailPath:"wednesday-urChTxajYKa", desc:"Wednesday Addams as a student." },
+  { subjectId:"4820822255225686840", title:"Dark", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/e617d431f604d5f223f1b54ed4b9a44f.jpg", year:"2017", rating:"8.7", type:"series", genre:"Crime", detailPath:"dark-english-UG1YreRp7K5", desc:"A family saga in a German town." },
+  { subjectId:"1716151170995028536", title:"Landman", poster:"https://pbcdnw.aoneroom.com/image/2025/12/02/fb97784b6e658e8c6d7813fb0cd8975d.jpg", year:"2024", rating:"8.2", type:"series", genre:"Drama", detailPath:"landman-EOXbCKpZL22", desc:"West Texas oil rigs fortune seeking." },
+  { subjectId:"2136335731818646680", title:"Fallout", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/b5c44d8606b70a8124338792213a7066.jpg", year:"2024", rating:"8.3", type:"series", genre:"Action", detailPath:"fallout-qfHeMzirOx2", desc:"Post-apocalyptic LA bunkers." },
+  { subjectId:"3819281169544270880", title:"The Witcher", poster:"https://pbcdnw.aoneroom.com/image/2025/11/25/a0556db0b6923ac7c210fe8b92168135.jpg", year:"2019", rating:"7.9", type:"series", genre:"Action", detailPath:"the-witcher-qdCxXLAl8y4", desc:"Geralt of Rivia, monster hunter." },
+  { subjectId:"5262873104975547168", title:"Tulsa King", poster:"https://pbcdnw.aoneroom.com/image/2025/12/02/05ba7442193c17115040adec740d31c8.jpg", year:"2022", rating:"7.9", type:"series", genre:"Action", detailPath:"tulsa-king-MsmATkU0Mg6", desc:"Mafia capo exiled to Tulsa." },
+  { subjectId:"3425205252130258896", title:"Gen V", poster:"https://pbcdnw.aoneroom.com/image/2025/12/03/553459017d603d9ad54980561567be76.jpg", year:"2023", rating:"7.6", type:"series", genre:"Action", detailPath:"gen-v-WXriVfxt154", desc:"From the world of The Boys." },
+  { subjectId:"4120704302786790728", title:"Task", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/f81e5cb17fdb5da5aa1c9de0726b9403.jpg", year:"2025", rating:"8.0", type:"series", genre:"Crime", detailPath:"task-QOUf94URoU4", desc:"FBI agent ends a string of robberies." },
+  { subjectId:"8955962000002143264", title:"Monster", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/b80fee19ffda0a648b1ccd87f6a00ae0.jpg", year:"2022", rating:"7.8", type:"series", genre:"Biography", detailPath:"monster-MY4FMlRoAFa", desc:"Real life stories of serial killers." },
 
-const S = {
-  filter: 'all', query: '',
-  searchTimer: null, io: null,
-  liked: new Set()
-};
+  // ===== TURKISH DRAMA =====
+  { subjectId:"4005576370830069944", title:"Arafta", poster:"https://pbcdnw.aoneroom.com/image/2025/11/24/06ce1018e2757aa2b51fa6b2e56d5bb9.jpg", year:"2025", rating:"6.1", type:"series", genre:"Drama", detailPath:"arafta-EKVBjg6ATL4", desc:"Arafta series." },
+  { subjectId:"3450802136764810992", title:"Esref Rüya", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/f929354e184066b157489206e9bce442.jpg", year:"2025", rating:"6.7", type:"series", genre:"Romance", detailPath:"esref-ruya-english-Eid3rL2IU64", desc:"A wealthy man captivated by love." },
+  { subjectId:"7994806617432904016", title:"Uzak Sehir", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/558bc46fcd42c6cf0b90dcc41bdda8ab.jpg", year:"2025", rating:"7.0", type:"series", genre:"Drama", detailPath:"uzak-sehir-english-0kslfQxiAw9", desc:"A woman arrives in her late husband's homeland." },
+  { subjectId:"5602977400880517312", title:"Gözleri Karadeniz", poster:"https://pbcdnw.aoneroom.com/image/2025/11/27/e343e1d550c2072ebae7c820b7faded7.jpg", year:"2025", rating:"4.7", type:"series", genre:"Drama", detailPath:"gozleri-karadeniz-english-Kf4mPb9HTF6", desc:"A young man discovers his dynasty heritage." },
+  { subjectId:"86722753964967664", title:"Sekizinci Aile", poster:"https://pbcdnw.aoneroom.com/image/2025/12/03/18469a9cb8fa52915acbb2cf4b5d6986.jpg", year:"2025", rating:"5.6", type:"series", genre:"Comedy", detailPath:"sekizinci-aile-SlvHoIQbp6", desc:"A textile family's rise to power." },
+  { subjectId:"6528924796020315528", title:"Golden Boy", poster:"https://pbcdnw.aoneroom.com/image/2025/10/04/dce0db163b78f998d3d6f02007a6a560.jpg", year:"2022", rating:"5.8", type:"series", genre:"Drama", detailPath:"golden-boy-english-8yNsSkMxiM7", desc:"A grandfather decides to marry off his grandson." },
+  { subjectId:"3645829386131197720", title:"Love Is in the Air", poster:"https://pbcdnw.aoneroom.com/image/2025/11/01/e512ae152719f65611a5ff66bd68354f.jpg", year:"2020", rating:"7.3", type:"series", genre:"Comedy", detailPath:"love-is-in-the-air-english-EmTWbR6Wjl4", desc:"Serkan and Eda pretend to be engaged." },
+  { subjectId:"8004440538315477328", title:"Tasacak Bu Deniz", poster:"https://pbcdnw.aoneroom.com/image/2025/12/02/b053e1f5c5fa0d886fd2cdb3d9d2f387.jpeg", year:"2025", rating:"9.6", type:"series", genre:"Drama", detailPath:"tasacak-bu-deniz-english-ko7Abqcqix9", desc:"Tasacak Bu Deniz." },
+  { subjectId:"6525922854398579024", title:"Güller ve Günahlar", poster:"https://pbcdnw.aoneroom.com/image/2025/11/20/51664bb9c14f1e821ee4b6855fb9c572.jpg", year:"2025", rating:"7.4", type:"series", genre:"Drama", detailPath:"guller-ve-gunahlar-english-ytMLctlN4M7", desc:"A man discovers his wife's secret." },
+  { subjectId:"4217130130365368296", title:"Bereketli Topraklar", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/6c390f2fda6dbc793c5123fb34b62a4f.jpg", year:"2025", rating:"6.4", type:"series", genre:"Drama", detailPath:"bereketli-topraklar-english-uZ9UMP2vw15", desc:"Two families in a power struggle." },
+  { subjectId:"4654037293458770872", title:"Halef: Köklerin Çagrisi", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/6eb2039d18bbf94b9e221bdc3721542c.jpg", year:"2025", rating:"5.2", type:"series", genre:"Drama", detailPath:"halef-koklerin-cagrisi-english-gWXmYruxNx5", desc:"A surgeon returns to Urfa." },
+  { subjectId:"4023234553341954448", title:"Sahtekarlar", poster:"https://pbcdnw.aoneroom.com/image/2025/10/16/dff141d3baf698e29cd122126ca0d9aa.jpg", year:"2025", rating:"9.7", type:"series", genre:"Crime", detailPath:"sahtekarlar-english-wKTA3tkscN4", desc:"Sahtekarlar." },
+  { subjectId:"5572285633302778048", title:"Veliaht", poster:"https://pbcdnw.aoneroom.com/image/2025/11/20/64bdfe5cf042ff52e06bb5568fc8c310.jpg", year:"2025", rating:"6.9", type:"series", genre:"Action", detailPath:"veliaht-english-wA4BupT7DD6", desc:"A mechanic takes on heir role." },
+  { subjectId:"7765162893733516680", title:"Kurulus: Orhan", poster:"https://pbcdnw.aoneroom.com/image/2025/10/31/d49e9ea5c39fb270cad6254487220adc.jpeg", year:"2023", rating:"6.4", type:"series", genre:"Action", detailPath:"kurulus-orhan-english-QSsQ1jLwCf9", desc:"Kurulus: Orhan." },
+  { subjectId:"2592280642931118072", title:"Ben Onun Annesiyim", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/f4162af43ca83510caeb55f801efa38d.jpg", year:"2025", rating:"6.8", type:"series", genre:"Drama", detailPath:"ben-onun-annesiyim-english-Ye8rdqIFu53", desc:"A woman wants to reunite with her daughter." },
+  { subjectId:"8196336103687868608", title:"Aynadaki Yabanci", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/f8b8c8a9e64c60790740ccaa9abf3130.jpg", year:"2025", rating:"7.2", type:"series", genre:"Drama", detailPath:"aynadaki-yabanci-english-q3P6FsZitL9", desc:"A woman with dark secrets." },
+  { subjectId:"7437268460243420912", title:"Ben Leman", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/263eb2d86e1f2a6c3492f0c8be4d3f72.jpg", year:"2025", rating:"6.5", type:"series", genre:"Drama", detailPath:"ben-leman-english-ccPwxVDLoR8", desc:"Ben Leman." },
+  { subjectId:"8981433585408313072", title:"Ask ve Gözyasi", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/dfd4d1175e50bfb3065c0c0b077a0def.jpg", year:"2025", rating:"5.5", type:"series", genre:"Drama", detailPath:"ask-ve-gozyasi-english-Y8NWzTM3tHa", desc:"A man tries to win back his wife." },
+  { subjectId:"2045204064002017008", title:"Kiskanmak", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/1a02c7546566097982bf21524ef2e8bc.jpg", year:"2025", rating:"6.9", type:"series", genre:"Drama", detailPath:"kiskanmak-english-ylURwsu35r2", desc:"Jealousy weaves through relationships." },
+  { subjectId:"3123917329827090768", title:"Cennetin Çocuklari", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/2ec6c5376fc1de15fa8bc2bd861d97e6.jpg", year:"2025", rating:"6.5", type:"series", genre:"Comedy", detailPath:"cennetin-cocuklari-english-CjkMwqCzLI3", desc:"Cennetin Çocuklari." },
 
-/* AVATAR */
-function loadAvatar() {
-  const saved = localStorage.getItem('blastflix_avatar_v2');
-  const avatarBtn = document.getElementById('avatarBtn');
-  if (saved) {
-    try {
-      const a = JSON.parse(saved);
-      const AVATARS = {
-        'man1': '👨', 'woman1': '👩', 'man2': '🧔', 'woman2': '👱',
-        'panda': '🐼', 'fox': '🦊', 'tiger': '🐯', 'frog': '🐸',
-        'lion': '🦁', 'wolf': '🐺', 'robot': '🤖', 'alien': '👽',
-        'ninja': '🥷', 'hero': '🦸', 'mask': '🎭', 'abstract': '🎨'
-      };
-      const emoji = AVATARS[a.id] || '👤';
-      avatarBtn.innerHTML = emoji;
-      avatarBtn.style.fontSize = '20px';
-    } catch {}
-  }
-}
-loadAvatar();
+  // ===== WESTERN TV =====
+  { subjectId:"227711592396478040", title:"The Abandons", poster:"https://pbcdnw.aoneroom.com/image/2025/12/01/fa46824a82234b25f90dea876a85da84.jpg", year:"2025", rating:"6.7", type:"series", genre:"Drama", detailPath:"the-abandons-UMqVoh8VOg", desc:"Families pursue their Manifest Destiny." },
+  { subjectId:"5763754289126593304", title:"Mayor of Kingstown", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/44e350f35a6110292b4bd7522db012e3.jpg", year:"2021", rating:"8.1", type:"series", genre:"Crime", detailPath:"mayor-of-kingstown-adii5ts3MR6", desc:"McLusky family in Kingstown, Michigan." },
+  { subjectId:"3082091617596194960", title:"Boots", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/2eb281838616e5cece38a4b794b4032a-s.jpg", year:"2025", rating:"7.9", type:"series", genre:"Comedy", detailPath:"boots-ytGC9jL0GF3", desc:"A gay teen joins the Marine Corps." },
+  { subjectId:"1285226284775361584", title:"The Last Frontier", poster:"https://pbcdnw.aoneroom.com/image/2025/12/04/af956ade984c9d7ee60c6b73f16e92d1.jpg", year:"2025", rating:"6.8", type:"series", genre:"Action", detailPath:"the-last-frontier-6bGhstHlWw1", desc:"A US Marshal in Alaska deals with a prison crash." },
+  { subjectId:"8425071555620880536", title:"Lazarus", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/e1a6a61f7adc20c855aa27bc46067251.jpg", year:"2025", rating:"6.2", type:"series", genre:"Mystery", detailPath:"lazarus-om3kAmRUm2a", desc:"A man experiences disturbing events." },
+  { subjectId:"6098665530947162904", title:"9-1-1", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/b51f96758b5e20c41e6627e07e118685.jpg", year:"2018", rating:"7.9", type:"series", genre:"Action", detailPath:"9-1-1-44RVZG4Xvg7", desc:"First responders in high-pressure situations." },
+  { subjectId:"8264471735991502064", title:"High Potential", poster:"https://pbcdnw.aoneroom.com/image/2025/10/16/101decd9ba512bf03b18aeee3831b131.jpeg", year:"2024", rating:"7.6", type:"series", genre:"Crime", detailPath:"high-potential-8UqmEtPmvQ9", desc:"A mom helps solve crimes." },
+  { subjectId:"4179251535492304688", title:"Grey's Anatomy", poster:"https://pbcdnw.aoneroom.com/image/2025/12/03/207fbc4b495b11554d7f9eead4519b22.jpg", year:"2005", rating:"7.6", type:"series", genre:"Drama", detailPath:"greys-anatomy-mjmvIV01JY4", desc:"Surgical interns' lives." },
+  { subjectId:"1493863293365143136", title:"House of David", poster:"https://pbcdnw.aoneroom.com/image/2025/12/02/26b243181907d6997080a6cdd821981c.jpg", year:"2025", rating:"7.4", type:"series", genre:"History", detailPath:"house-of-david-iVwYG0pUlM1", desc:"King Saul and David." },
+  { subjectId:"8617584105930344264", title:"Black Rabbit", poster:"https://pbcdnw.aoneroom.com/image/2025/10/04/b08d79862ed7ca8ed5dd672957879de1.jpg", year:"2025", rating:"7.3", type:"series", genre:"Crime", detailPath:"black-rabbit-UmN1KLQCAga", desc:"NYC hotspot owner reunites with brother." },
+  { subjectId:"8760681588620428552", title:"The Terminal List: Dark Wolf", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/3be1030a6d441c7c9e22f1080f21bac4.jpg", year:"2025", rating:"7.6", type:"series", genre:"Action", detailPath:"the-terminal-list-dark-wolf-6PO0mcU0ara", desc:"Navy SEAL Ben Edwards' new job." },
 
-document.addEventListener('DOMContentLoaded', () => {
-  hydrateLikes();
-  buildFilters();
-  paintFeed();
-  wireSearch();
-  document.getElementById('shuffleBtn').addEventListener('click', surpriseMe);
-});
-
-function hydrateLikes() {
-  try {
-    const arr = JSON.parse(localStorage.getItem('blastflix_favorites') || '[]');
-    S.liked = new Set(arr.map(x => x.subjectId));
-  } catch { S.liked = new Set(); }
-}
-function isLiked(id) { return S.liked.has(id); }
-function toggleLike(id, btn) {
-  let arr = [];
-  try { arr = JSON.parse(localStorage.getItem('blastflix_favorites') || '[]'); } catch {}
-  const has = arr.some(x => x.subjectId === id);
-  const film = CATALOG.find(m => m.id === id);
-  if (has) {
-    arr = arr.filter(x => x.subjectId !== id);
-    S.liked.delete(id);
-    btn.classList.remove('liked');
-  } else if (film) {
-    arr.unshift({
-      subjectId: film.subjectId, title: film.title, poster: film.poster,
-      year: film.year, rating: film.rating, type: film.type,
-      detailPath: film.detailPath, desc: film.desc, addedAt: Date.now()
-    });
-    S.liked.add(id);
-    btn.classList.add('liked');
-  }
-  localStorage.setItem('blastflix_favorites', JSON.stringify(arr));
-}
-
-function buildFilters() {
-  const track = document.getElementById('filterTrack');
-  const items = [
-    { k:'all', l:'Tous' }, { k:'Action', l:'Action' }, { k:'Drama', l:'Drama' },
-    { k:'Comedy', l:'Comédie' }, { k:'Crime', l:'Crime' }, { k:'Sci-Fi', l:'Sci-Fi' },
-    { k:'Animation', l:'Animation' }, { k:'Horror', l:'Horreur' }, { k:'Thriller', l:'Thriller' },
-    { k:'Series', l:'Séries' }
-  ];
-  track.innerHTML = items.map(i =>
-    `<button class="filter ${i.k === 'all' ? 'on' : ''}" data-k="${i.k}">${i.l}</button>`
-  ).join('');
-  track.querySelectorAll('.filter').forEach(b => {
-    b.addEventListener('click', () => {
-      track.querySelectorAll('.filter').forEach(x => x.classList.remove('on'));
-      b.classList.add('on');
-      S.filter = b.dataset.k;
-      paintFeed();
-    });
-  });
-}
-
-function paintFeed() {
-  const feed = document.getElementById('feed');
-  let list = CATALOG;
-  if (S.filter === 'Series') list = CATALOG.filter(m => m.type === 'series');
-  else if (S.filter !== 'all') list = CATALOG.filter(m => m.genre.includes(S.filter));
-
-  if (S.query) {
-    const q = S.query;
-    list = list.filter(m =>
-      m.title.toLowerCase().includes(q) || m.genre.toLowerCase().includes(q)
-    );
-  }
-
-  if (!list.length) {
-    feed.innerHTML = `
-      <div class="no-result">
-        ${I.search}
-        <h3>Aucun résultat</h3>
-        <p>Essayez un autre titre ou genre.</p>
-      </div>`;
-    return;
-  }
-
-  let html = '';
-
-  if (S.filter === 'all' && !S.query) {
-    /* TOP 10 FILMS — STYLE NETFLIX */
-    const top10 = CATALOG
-      .filter(m => m.type === 'movie')
-      .sort((a, b) => parseFloat(b.rating) - parseFloat(a.rating))
-      .slice(0, 10);
-
-    if (top10.length) {
-      html += `
-        <section class="block">
-          <div class="block-head">
-            <h2 class="block-title"><span class="mark"></span>Top 10 Films <span class="tag">Hot</span></h2>
-            <a href="movies.html" class="block-link">Tout voir ${I.chev}</a>
-          </div>
-          <div class="top10-rail">
-            ${top10.map((m, i) => top10HTML(m, i + 1)).join('')}
-          </div>
-        </section>`;
-    }
-
-    /* NOUVEAUTÉS */
-    const newList = CATALOG.filter(m => m.year === '2025').slice(0, 6);
-    if (newList.length) {
-      html += `
-        <section class="block">
-          <div class="block-head">
-            <h2 class="block-title"><span class="mark"></span>Nouveautés <span class="tag">New</span></h2>
-            <a href="movies.html" class="block-link">Tout voir ${I.chev}</a>
-          </div>
-          <div class="rail-clip"><div class="rail">
-            ${newList.map(m => tileHTML(m, null, true)).join('')}
-          </div></div>
-        </section>`;
-    }
-
-    /* SÉRIES */
-    const series = CATALOG.filter(m => m.type === 'series').slice(0, 5);
-    if (series.length) {
-      html += `
-        <section class="block">
-          <div class="block-head">
-            <h2 class="block-title"><span class="mark"></span>${I.crown} Séries populaires</h2>
-            <a href="movies.html" class="block-link">Tout voir ${I.chev}</a>
-          </div>
-          <div class="rail-clip"><div class="rail">
-            ${series.map((m, i) => tileHTML(m, i + 1)).join('')}
-          </div></div>
-        </section>`;
-    }
-
-    /* TENDANCES */
-    const hot = CATALOG.filter(m => m.type === 'movie' && parseFloat(m.rating) >= 7.5).slice(0, 5);
-    if (hot.length) {
-      html += `
-        <section class="block">
-          <div class="block-head">
-            <h2 class="block-title"><span class="mark"></span>${I.fire} Tendances</h2>
-            <a href="movies.html" class="block-link">Tout voir ${I.chev}</a>
-          </div>
-          <div class="rail-clip"><div class="rail">
-            ${hot.map((m, i) => tileHTML(m, i + 1)).join('')}
-          </div></div>
-        </section>`;
-    }
-
-    /* ANIMATION */
-    const anim = CATALOG.filter(m => m.genre === 'Animation').slice(0, 6);
-    if (anim.length) {
-      html += `
-        <section class="block">
-          <div class="block-head">
-            <h2 class="block-title"><span class="mark"></span>${I.clap} Animation</h2>
-            <a href="movies.html" class="block-link">Tout voir ${I.chev}</a>
-          </div>
-          <div class="rail-clip"><div class="rail">
-            ${anim.map(m => tileHTML(m, null)).join('')}
-          </div></div>
-        </section>`;
-    }
-
-    html += `
-      <section class="block" style="margin-bottom:24px">
-        <a href="movies.html" class="block-link" style="width:100%;justify-content:center;padding:14px;font-size:13px;">
-          ${I.clap} Explorer tout le catalogue (${CATALOG.length}) ${I.chev}
-        </a>
-      </section>`;
-  }
-
-  /* GENRE SECTIONS */
-  const groups = {};
-  list.forEach(m => {
-    const g = m.genre.split(',')[0].trim();
-    (groups[g] = groups[g] || []).push(m);
-  });
-  Object.keys(groups).forEach(g => {
-    html += `
-      <section class="block">
-        <div class="block-head">
-          <h2 class="block-title"><span class="mark"></span>${I.clap} ${g}</h2>
-          <a href="movies.html" class="block-link">Tout voir ${I.chev}</a>
-        </div>
-        <div class="mosaic">${groups[g].slice(0, 6).map(m => tileHTML(m)).join('')}</div>
-      </section>`;
-  });
-
-  feed.innerHTML = html;
-  wireLazy();
-}
-
-/* ============================================================
-   TOP 10 HTML — STYLE NETFLIX
-   ============================================================ */
-function top10HTML(m, rank) {
-  const p = new URLSearchParams({
-    subjectId: m.subjectId, title: m.title, poster: m.poster,
-    year: m.year, rating: m.rating, type: m.type,
-    detailPath: m.detailPath, desc: m.desc
-  });
-  return `
-    <a href="player.html?${p.toString()}" class="top10-card">
-      <div class="top10-num">${rank}</div>
-      <div class="top10-poster" style="background-image:url('${m.poster}')">
-        <div class="top10-info">
-          <div class="top10-title">${m.title}</div>
-        </div>
-      </div>
-    </a>`;
-}
-
-function tileHTML(m, rank, isNew) {
-  const p = new URLSearchParams({
-    subjectId: m.subjectId, title: m.title, poster: m.poster,
-    year: m.year, rating: m.rating, type: m.type,
-    detailPath: m.detailPath, desc: m.desc
-  });
-  const liked = isLiked(m.id);
-  const rankBadge = rank ? `<div class="tile-rank">${rank}</div>` : '';
-  const newBadge = isNew ? `<div class="tile-new">New</div>` : '';
-  return `
-    <a href="player.html?${p.toString()}" class="tile">
-      <div class="tile-frame">
-        ${rankBadge}
-        ${newBadge}
-        <div class="tile-hd">HD</div>
-        <button class="tile-heart ${liked ? 'liked' : ''}"
-                onclick="event.preventDefault();event.stopPropagation();toggleLike('${m.id}',this);"
-                aria-label="Favori">${I.heart}</button>
-        <div class="tile-skel"></div>
-        <img class="tile-img" data-src="${m.poster}" alt="${m.title}" loading="lazy" decoding="async"
-             onerror="this.style.display='none';">
-      </div>
-      <div class="tile-body">
-        <div class="tile-name">${m.title}</div>
-        <div class="tile-info">
-          <span>${m.year}</span>
-          <span class="star">${I.star}${m.rating}</span>
-          <span class="badge">${m.genre.split(',')[0]}</span>
-        </div>
-      </div>
-    </a>`;
-}
-
-function wireLazy() {
-  if (S.io) S.io.disconnect();
-  const imgs = document.querySelectorAll('.tile-img[data-src]');
-  if (!('IntersectionObserver' in window)) {
-    imgs.forEach(img => {
-      img.src = img.dataset.src;
-      img.classList.add('ready');
-      const sk = img.parentElement.querySelector('.tile-skel');
-      if (sk) sk.remove();
-    });
-    return;
-  }
-  S.io = new IntersectionObserver((entries, obs) => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      const img = e.target;
-      const src = img.dataset.src;
-      if (src) {
-        img.src = src;
-        img.onload = () => {
-          img.classList.add('ready');
-          const sk = img.parentElement.querySelector('.tile-skel');
-          if (sk) sk.remove();
-        };
-        img.removeAttribute('data-src');
-      }
-      obs.unobserve(img);
-    });
-  }, { rootMargin: '300px' });
-  imgs.forEach(i => S.io.observe(i));
-}
-
-function wireSearch() {
-  const layer = document.getElementById('searchLayer');
-  const openBtn = document.getElementById('openSearch');
-  const closeBtn = document.getElementById('closeSearch');
-  const field = document.getElementById('searchField');
-
-  openBtn.addEventListener('click', () => {
-    layer.classList.add('open');
-    setTimeout(() => field.focus(), 120);
-  });
-  const close = () => {
-    layer.classList.remove('open');
-    field.value = '';
-    S.query = '';
-    paintFeed();
-  };
-  closeBtn.addEventListener('click', close);
-  layer.addEventListener('click', e => { if (e.target === layer) close(); });
-  field.addEventListener('input', e => {
-    clearTimeout(S.searchTimer);
-    S.searchTimer = setTimeout(() => {
-      S.query = e.target.value.trim().toLowerCase();
-      paintFeed();
-    }, 180);
-  });
-}
-
-function surpriseMe() {
-  const m = CATALOG[Math.floor(Math.random() * CATALOG.length)];
-  const p = new URLSearchParams({
-    subjectId: m.subjectId, title: m.title, poster: m.poster,
-    year: m.year, rating: m.rating, type: m.type,
-    detailPath: m.detailPath, desc: m.desc
-  });
-  location.href = `player.html?${p.toString()}`;
-}
-
-window.addEventListener('focus', loadAvatar);
-</script>
-</body>
-                                           </html>
+  // ===== K-DRAMA =====
+  { subjectId:"5140442812177173552", title:"The Moon Flows Through the River", poster:"https://pbcdnw.aoneroom.com/image/2025/11/29/537ba2e764d923c23cf271771331d22e.jpg", year:"2025", rating:"7.7", type:"series", genre:"Comedy", detailPath:"the-moon-flows-through-the-river-UccWhnwhJ76", desc:"A prince and a merchant swap souls." },
+  { subjectId:"6642751429658696096", title:"Taxi Driver", poster:"https://pbcdnw.aoneroom.com/image/2025/11/02/96a9c51973ee296b4539d48c40740ad2.jpg", year:"2021", rating:"8.1", type:"series", genre:"Action", detailPath:"taxi-driver-STi4l34SHU7", desc:"A deluxe taxi driver gets revenge." },
+  { subjectId:"8551787290014663888", title:"Dear X", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/4c259736189c9a20e42e96a5dd7e5c73.jpg", year:"2025", rating:"6.8", type:"series", genre:"Crime", detailPath:"dear-x-mZjVxV8hJba", desc:"A woman dons a mask to rise to power." },
+  { subjectId:"2540915058863915040", title:"The Manipulated", poster:"https://pbcdnw.aoneroom.com/image/2025/11/30/e095d03a689dc34ca01e92c04bce8872.jpg", year:"2025", rating:"8.0", type:"series", genre:"Action", detailPath:"the-manipulated-wkqcEvUpH13", desc:"A man takes revenge on those who framed him." },
+  { subjectId:"7532552730611960632", title:"The 4th Love Revolution", poster:"https://pbcdnw.aoneroom.com/image/2025/11/19/0f4758568844d32a190b822c98889bd4.jpg", year:"2025", rating:"6.4", type:"series", genre:"Comedy", detailPath:"the-4th-love-revolution-gAOxnWCarY8", desc:"University merger leads to romance." },
+  { subjectId:"1180032457555560968", title:"Dynamite Kiss", poster:"https://pbcdnw.aoneroom.com/image/2025/11/27/70d86c2a1b7b78804313b607fad4fb5a.jpg", year:"2025", rating:"8.2", type:"series", genre:"Comedy", detailPath:"dynamite-kiss-O3t3G9Nyap1", desc:"A single woman disguises as married mom." },
+  { subjectId:"8042839547396475400", title:"Don't Call Me Ma'am", poster:"https://pbcdnw.aoneroom.com/image/2025/11/10/99293c4c82f04ed69861b357424c5ebd.jpg", year:"2025", rating:"7.1", type:"series", genre:"Comedy", detailPath:"dont-call-me-maam-wY0aFv0i8A9", desc:"Three 41-year-old friends." },
+  { subjectId:"7595822042025819976", title:"As You Stood By", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/87f6924d897dff6f630ff197530e9ded.jpg", year:"2025", rating:"9.2", type:"series", genre:"Crime", detailPath:"as-you-stood-by-6Xy2gECW639", desc:"Two women driven to murder." },
+  { subjectId:"7067777287819083920", title:"Would You Marry Me?", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/7d0bfa691305f4b5f63105dc9d1bbbcf.jpg", year:"2025", rating:"8.1", type:"series", genre:"Comedy", detailPath:"would-you-marry-me-ESDvhDGu6q8", desc:"A fake husband for 90 days." },
+  { subjectId:"6200753306537968464", title:"Spirit Fingers", poster:"https://pbcdnw.aoneroom.com/image/2025/11/02/8bae20a5042e65b4f8289f607a090abb.jpg", year:"2025", rating:"9.4", type:"series", genre:"Comedy", detailPath:"spirit-fingers-gmrYmeZv3o7", desc:"A scared high school girl finds herself." },
+  { subjectId:"8687022708368067632", title:"Ms. Incognito", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/36e79c73f56bca2ece63f9f2c66692af.jpg", year:"2025", rating:"8.5", type:"series", genre:"Crime", detailPath:"ms-incognito-sCoKXiGEIla", desc:"A bodyguard enters a contract marriage." },
+  { subjectId:"8962252613651680272", title:"Last Summer", poster:"https://pbcdnw.aoneroom.com/image/2025/11/03/b8d786cb20b369da411d94b66d168919.jpg", year:"2025", rating:"6.2", type:"series", genre:"Drama", detailPath:"last-summer-8QgGc89d3Ga"
